@@ -3,44 +3,69 @@
   "location": "Toronto, ON",
   "email": "mrheidarpoor7@gmail.com",
   "linkedin": "https://www.linkedin.com/in/mohammadreza-heidarpoor/",
-  "employer": "York University",
-  "department": "Athletics & Recreation",
-  "role": "Facilities Operations Events",
-  "period": "January 2026 to present",
-  "degree": "Bachelor of Information Technology",
-  "graduation": "Expected 2029",
   "credential": "Cisco Certified Specialist – Enterprise Core",
-  "cabling": ["Ethernet", "microphone", "XLR audio"],
-  "otherExperience": [
+  "experience": [
     {
-      "role": "IT Support Specialist",
-      "employer": "Boosting Market",
-      "period": "September 2025 to present",
-      "summary": "Troubleshoot device, software, and account issues and write setup instructions for clients.",
+      "role": "Facilities Operations Crew Member",
+      "employer": "York University · Athletics & Recreation",
+      "period": "May 2026 to present",
+      "summary": "Set up venues and equipment for professional teams and run pregame AV and microphone checks. Built the office’s repair ticketing and inventory workflows and maintain records in Access and Excel.",
       "details": [
-        "Troubleshoot hardware, software, system performance, and account issues for clients.",
-        "Document fixes and guide clients through setup and configuration."
+        "Set up venues and supply equipment for professional football, soccer, basketball and volleyball teams. Perform pregame AV and microphone checks.",
+        "Built repair ticketing and inventory workflows using Microsoft Forms, SharePoint, Power Automate, Teams and Excel. Maintain office records in Access and Excel."
       ]
     },
     {
-      "role": "Networking Tutor",
-      "employer": "Freelance",
-      "period": "2022 to present",
-      "summary": "Teach networking fundamentals and guide learners through Cisco Packet Tracer labs.",
+      "role": "Web Development & Database Support",
+      "employer": "Independent projects",
+      "period": "January 2025 to April 2025",
+      "summary": "Built a website for Desa Foam Insulation and managed database records for Boosting Market.",
       "details": [
-        "Teach CCNA topics such as subnetting, switching, routing, and VLANs through Cisco Packet Tracer labs.",
-        "Prepare and grade assessments and coach learners through configuration exercises."
+        "Built a website for Desa Foam Insulation and managed database records for Boosting Market."
       ]
     },
     {
-      "role": "Network Support",
-      "employer": "Technology Services",
-      "period": "February 2022 to August 2023",
-      "summary": "Installed office cabling and switches and helped customers resolve connectivity issues.",
+      "role": "Teaching Assistant, CCNA Labs",
+      "employer": "Online CCNA course",
+      "period": "January 2023 to December 2024",
+      "summary": "Set up GNS3 and Cisco Packet Tracer and built practice topologies. Guided students through routing and switching labs and helped troubleshoot lab setups.",
       "details": [
-        "Installed network cabling, switches, and networked devices in small and midsize offices.",
-        "Diagnosed connectivity issues and provided Level 1 and Level 2 support, including remote configuration."
+        "Prepared GNS3 and Cisco Packet Tracer environments and built practice topologies for an online CCNA course.",
+        "Guided students through lab exercises and helped troubleshoot simulator and network configuration issues."
       ]
+    },
+    {
+      "role": "Junior Network Engineer",
+      "employer": "Iranian Technology Company",
+      "period": "March 2022 to December 2022",
+      "summary": "Configured office Cisco routers and switches and provisioned Yealink and Cisco IP phones. Performed initial FortiGate setup and connected office equipment to the ISP.",
+      "details": [
+        "Configured office Cisco routers and switches and provisioned Yealink and Cisco IP phones.",
+        "Performed initial FortiGate firewall setup and configured TP-Link, ASUS and Cisco equipment for ISP connectivity."
+      ]
+    },
+    {
+      "role": "PC Assembly & Hardware Support",
+      "employer": "Computer hardware retailer",
+      "period": "January 2019 to December 2021",
+      "summary": "Assembled PCs, installed Windows and Ubuntu Linux, set up applications and made Ethernet cables. Assisted network administrators with Cisco switch configuration when needed.",
+      "details": [
+        "Assembled PCs, installed Windows and Ubuntu Linux, configured applications and made Ethernet cables.",
+        "Assisted network administrators with Cisco switch configuration and troubleshooting when needed."
+      ]
+    }
+  ],
+  "additionalExperience": "Provided independent Dota 2 rank-boosting services between roles.",
+  "education": [
+    {
+      "institution": "York University",
+      "program": "Bachelor of Information Technology",
+      "period": "2025 to present · Expected 2029"
+    },
+    {
+      "institution": "Ontario Tech University",
+      "program": "Prior studies in Information Technology and IT Security",
+      "period": "2023 to 2025"
     }
   ]
 }

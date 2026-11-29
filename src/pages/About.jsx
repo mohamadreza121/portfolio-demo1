@@ -48,13 +48,6 @@ const beats = [
   },
 ];
 
-const career = [{
-  role: profile.role,
-  employer: profile.employer + " · " + profile.department,
-  period: profile.period,
-  summary: "Support events and AV setups and build repair and inventory workflows for the facilities team.",
-}, ...profile.otherExperience];
-
 function RepairArtifact({ beat, mode }) {
   const Icon = beat.icon;
   return (
@@ -175,7 +168,7 @@ export default function About() {
               <span className="about-title-line"><DecryptedText text="venue floor" animateOn="view" sequential speed={34} revealDirection="start" revealDelay={100} /></span>{" "}
               <span className="about-title-line about-title-line--accent"><DecryptedText text="to the back office." animateOn="view" sequential speed={34} revealDirection="start" revealDelay={200} /></span>
             </h1>
-            <p className="about-intro__bio">I'm Mohammadreza Heidarpoor. I study information technology at York, support live events with Athletics &amp; Recreation, and build tools that help the crew keep track of repairs and equipment.</p>
+            <p className="about-intro__bio">I study information technology at York and work with the Athletics &amp; Recreation facilities crew. I help prepare venues and equipment for game day and build Microsoft 365 workflows that help the office track repairs and inventory.</p>
             <button type="button" className="about-action cursor-target" onClick={() => {
               const simple = window.matchMedia("(prefers-reduced-motion: reduce), (pointer: coarse), (max-width: 880px)").matches;
               storyRef.current?.querySelector("h2")?.focus({ preventScroll: true });
@@ -201,7 +194,7 @@ export default function About() {
           <header>
             <p className="about-kicker">The workbench</p>
             <h2 id="about-workbench-title">Before the doors open.</h2>
-            <p>I make Ethernet and XLR microphone cables and help with AV checks and equipment setup for live events.</p>
+            <p>I make Ethernet and XLR microphone cables, set up event equipment, and check AV systems and microphones before games.</p>
           </header>
           <figure>
             <img src="/about-workbench.webp" alt="Close-up of an RJ45 Ethernet plug and a three-pin XLR microphone connector on a dark workbench" width="1440" height="960" loading="lazy" decoding="async" />
@@ -209,13 +202,13 @@ export default function About() {
           </figure>
         </section>
 
-        <section className="about-career" aria-labelledby="about-career-title">
+        <section id="career" className="about-career" aria-labelledby="about-career-title">
           <header>
             <p className="about-kicker">Career timeline</p>
             <h2 id="about-career-title">Where I’ve worked.</h2>
           </header>
           <ol className="about-career__list">
-            {career.map(({ role, employer, period, summary }) => (
+            {profile.experience.map(({ role, employer, period, summary }) => (
               <li key={role}>
                 <p className="about-career__period">{period}</p>
                 <div><h3>{role}</h3><p className="about-career__employer">{employer}</p></div>
@@ -223,9 +216,21 @@ export default function About() {
               </li>
             ))}
           </ol>
+          <p className="about-career__additional">{profile.additionalExperience}</p>
           <div className="about-career__closing">
-            <p>{profile.degree}<small>{profile.employer} · {profile.graduation}</small></p>
-            <p>{profile.credential}</p>
+            <section className="about-career__education" aria-labelledby="about-education-title">
+              <h3 className="about-kicker" id="about-education-title">Education</h3>
+              {profile.education.map(({ institution, program, period }) => (
+                <div key={institution}>
+                  <p>{institution}</p>
+                  <small>{program}{period && <> · {period}</>}</small>
+                </div>
+              ))}
+            </section>
+            <div className="about-career__credential">
+              <p className="about-kicker">Certification</p>
+              <p>{profile.credential}</p>
+            </div>
             <div className="about-actions">
               <a className="about-action cursor-target" href="/Mohammadreza-Heidarpoor-Resume.pdf" download><FaDownload aria-hidden="true" /> Download résumé</a>
               <a className="about-action cursor-target" href={"mailto:" + profile.email}><FaEnvelope aria-hidden="true" /> Get in touch</a>
