@@ -65,6 +65,7 @@
 .about-action:focus-visible { outline: 2px solid var(--accent); outline-offset: 4px; }
 
 .about-portrait {
+  --about-portrait-tone: brightness(.88) saturate(.94);
   position: relative;
   width: min(100%, 575px, 70svh);
   margin: 0;
@@ -106,7 +107,7 @@
   height: 100%;
   object-fit: contain;
   object-position: center bottom;
-  filter: drop-shadow(0 0 10px var(--accent-glow)) drop-shadow(0 0 24px #2f936b66);
+  filter: var(--about-portrait-tone) drop-shadow(0 0 10px var(--accent-glow)) drop-shadow(0 0 24px #2f936b66);
   mask-image: linear-gradient(#000 76%, #000e 89%, transparent);
 }
 .about-portrait figcaption,
@@ -263,7 +264,7 @@
   .about-artifact__body { padding-block: 19px; }
 }
 @media (prefers-reduced-motion: reduce) {
-  .about-portrait img { filter: none; }
+  .about-portrait img { filter: var(--about-portrait-tone); }
 }
 
 @media (min-width: 721px) and (max-width: 880px) and (pointer: fine) {
