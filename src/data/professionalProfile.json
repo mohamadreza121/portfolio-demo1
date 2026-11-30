@@ -9,28 +9,28 @@
       "role": "Facilities Operations Crew Member",
       "employer": "York University · Athletics & Recreation",
       "period": "May 2026 to present",
-      "summary": "Set up venues and equipment for professional teams and run pregame AV and microphone checks. Built the office’s repair ticketing and inventory workflows and maintain records in Access and Excel.",
+      "summary": "Built repair ticketing and inventory intake workflows in Microsoft 365 and maintain office records in Access and Excel. Prepare venues and equipment for professional sporting events and run pregame AV checks.",
       "details": [
-        "Set up venues and supply equipment for professional football, soccer, basketball and volleyball teams. Perform pregame AV and microphone checks.",
-        "Built repair ticketing and inventory workflows using Microsoft Forms, SharePoint, Power Automate, Teams and Excel. Maintain office records in Access and Excel."
+        "Built repair ticketing and inventory intake workflows using Microsoft Forms, SharePoint, Power Automate, Teams, and Excel. Maintain office records in Access and Excel.",
+        "Prepare venues and equipment for professional football, soccer, basketball, and volleyball events. Perform pregame AV and microphone checks."
       ]
     },
     {
       "role": "Web Development & Database Support",
       "employer": "Independent projects",
       "period": "January 2025 to April 2025",
-      "summary": "Built a website for Desa Foam Insulation and managed database records for Boosting Market.",
+      "summary": "Built a website for Desa Foam Insulation and maintained database records for Boosting Market.",
       "details": [
-        "Built a website for Desa Foam Insulation and managed database records for Boosting Market."
+        "Built a website for Desa Foam Insulation and maintained database records for Boosting Market."
       ]
     },
     {
       "role": "Teaching Assistant, CCNA Labs",
       "employer": "Online CCNA course",
       "period": "January 2023 to December 2024",
-      "summary": "Set up GNS3 and Cisco Packet Tracer and built practice topologies. Guided students through routing and switching labs and helped troubleshoot lab setups.",
+      "summary": "Built practice topologies in GNS3 and Cisco Packet Tracer and created Anki flashcards for CCNA topics. Guided students through labs and helped troubleshoot configurations.",
       "details": [
-        "Prepared GNS3 and Cisco Packet Tracer environments and built practice topologies for an online CCNA course.",
+        "Built practice topologies in GNS3 and Cisco Packet Tracer and created Anki flashcards to reinforce CCNA topics.",
         "Guided students through lab exercises and helped troubleshoot simulator and network configuration issues."
       ]
     },
@@ -38,20 +38,20 @@
       "role": "Junior Network Engineer",
       "employer": "Iranian Technology Company",
       "period": "March 2022 to December 2022",
-      "summary": "Configured office Cisco routers and switches and provisioned Yealink and Cisco IP phones. Performed initial FortiGate setup and connected office equipment to the ISP.",
+      "summary": "Configured Cisco routers and switches for office networks and provisioned Yealink and Cisco IP phones. Performed initial FortiGate setup and configured equipment for ISP connectivity.",
       "details": [
-        "Configured office Cisco routers and switches and provisioned Yealink and Cisco IP phones.",
-        "Performed initial FortiGate firewall setup and configured TP-Link, ASUS and Cisco equipment for ISP connectivity."
+        "Configured Cisco routers and switches for office networks and provisioned Yealink and Cisco IP phones.",
+        "Performed initial FortiGate firewall setup and configured TP-Link, ASUS, and Cisco equipment for ISP connectivity."
       ]
     },
     {
       "role": "PC Assembly & Hardware Support",
       "employer": "Computer hardware retailer",
       "period": "January 2019 to December 2021",
-      "summary": "Assembled PCs, installed Windows and Ubuntu Linux, set up applications and made Ethernet cables. Assisted network administrators with Cisco switch configuration when needed.",
+      "summary": "Assembled PCs, installed Windows and Ubuntu, set up applications, and made Ethernet cables. Helped network administrators configure and troubleshoot Cisco switches.",
       "details": [
-        "Assembled PCs, installed Windows and Ubuntu Linux, configured applications and made Ethernet cables.",
-        "Assisted network administrators with Cisco switch configuration and troubleshooting when needed."
+        "Assembled PCs, installed Windows and Ubuntu, configured applications, and made Ethernet cables.",
+        "Assisted network administrators with Cisco switch configuration and troubleshooting."
       ]
     }
   ],
