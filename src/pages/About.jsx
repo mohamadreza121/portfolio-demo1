@@ -180,8 +180,8 @@ export default function About() {
               {loadPortrait && (
                 <img src={portrait960}
                   srcSet={`${portrait480} 480w, ${portrait960} 960w, ${portrait1200} 1200w`}
-                  sizes="(max-width: 880px) min(100vw - 36px, 490px), min(40vw, 590px)"
-                  alt={profile.name} width="1200" height="1263" decoding="async" />
+                  sizes="(max-width: 880px) min(100vw - 36px, 490px), min(40vw, 575px, 70svh)"
+                  alt={profile.name} width="1200" height="1200" decoding="async" />
               )}
             </div>
             <figcaption><span>{profile.name}</span><span>{profile.location}</span></figcaption>
