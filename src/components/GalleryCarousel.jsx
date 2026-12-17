@@ -4,7 +4,7 @@ import useNearViewport from "../hooks/useNearViewport";
 import "./GalleryCarousel.css";
 
 export default function GalleryCarousel({
-  items, label, itemLabel, viewLabel, renderCaption, renderViewer,
+  items, label, itemLabel, viewLabel, renderBadge, renderCaption, renderViewer,
   className = "", lockOnSlides = false,
 }) {
   const [selected, setSelected] = useState(0);
@@ -67,7 +67,7 @@ export default function GalleryCarousel({
   useLayoutEffect(() => {
     if (!refocusSlide.current) return;
     refocusSlide.current = false;
-    stage.current.querySelector('.credential-slide[data-slot="0"]')?.focus({ preventScroll: true });
+    stage.current.querySelector('.credential-slide[data-slot="0"] button')?.focus({ preventScroll: true });
   }, [selected]);
 
   function onKeys(event) {
@@ -75,7 +75,7 @@ export default function GalleryCarousel({
     if (!(event.key in moves)) return;
     event.preventDefault();
     if (!moves[event.key]) return;
-    refocusSlide.current = event.target.matches(".credential-slide");
+    refocusSlide.current = Boolean(event.target.closest(".credential-slide"));
     step(moves[event.key]);
   }
 
@@ -86,7 +86,7 @@ export default function GalleryCarousel({
   }
 
   function steerWithMouse(event) {
-    if (event.pointerType !== "mouse" || event.buttons || viewer || event.target.closest(".credential-step")) {
+    if (event.pointerType !== "mouse" || event.buttons || viewer || event.target.closest(".credential-step, a")) {
       stopHover();
       return;
     }
@@ -165,19 +165,22 @@ export default function GalleryCarousel({
                 const offset = (index - selected + midpoint + total) % total - midpoint;
                 const distance = Math.abs(offset);
                 return (
-                  <button key={item.title} type="button" className="credential-slide" data-slot={offset} data-cursor-target={lockOnSlides && distance <= 2 ? "" : undefined}
-                    disabled={distance > 2} tabIndex={offset === 0 ? 0 : -1} aria-hidden={distance > 2 || undefined}
-                    aria-label={(offset === 0 ? "View " : "Select ") + item.title}
-                    onClick={() => {
-                      if (offset === 0) openViewer();
-                      else {
-                        stopHover();
-                        setSelected(index);
-                      }
-                    }}>
-                    <img src={near && distance <= 2 ? item.thumb : undefined} alt="" draggable="false" decoding="async" />
-                    {offset === 0 && <span className="credential-slide__expand" aria-hidden="true"><FaExpand /></span>}
-                  </button>
+                  <div key={item.title} className="credential-slide" data-slot={offset} aria-hidden={distance > 2 || undefined}
+                    data-cursor-target={lockOnSlides && distance <= 2 ? "" : undefined}>
+                    <button type="button" className="credential-slide__button" disabled={distance > 2} tabIndex={offset === 0 ? 0 : -1}
+                      aria-label={(offset === 0 ? "View " : "Select ") + item.title}
+                      onClick={() => {
+                        if (offset === 0) openViewer();
+                        else {
+                          stopHover();
+                          setSelected(index);
+                        }
+                      }}>
+                      <img src={near && distance <= 2 ? item.thumb : undefined} alt="" draggable="false" decoding="async" />
+                      {offset === 0 && <span className="credential-slide__expand" aria-hidden="true"><FaExpand /></span>}
+                    </button>
+                    {near && distance <= 2 && renderBadge?.(item, offset === 0)}
+                  </div>
                 );
               })}
             </div>
