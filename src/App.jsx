@@ -57,12 +57,12 @@ export default function App() {
     return () => { delete root.dataset.phase; };
   }, [intro]);
 
-  useEffect(() => {
+  // Reset before the mobile layout positions a deep link on its first frame.
+  useLayoutEffect(() => {
     if ("scrollRestoration" in window.history) {
       window.history.scrollRestoration = "manual";
     }
-    document.documentElement.scrollTop = 0;
-    document.body.scrollTop = 0;
+    window.scrollTo({ top: 0, behavior: "instant" });
   }, []);
 
   useEffect(() => {

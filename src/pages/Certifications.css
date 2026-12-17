@@ -59,3 +59,79 @@
   .credential-header .credential-heading-copy h1 { font-size: clamp(1.85rem, 8.8vw, 4.2rem); }
   .credential-header h1 > .credential-title-accent { display: block; }
 }
+
+/* Reserve room for the raised corner even on short laptop screens. */
+@media (min-width: 781px) {
+  .certifications-page .credential-spotlight { height: clamp(355px, 39vw, 528px); }
+  .certifications-page .credential-slide { width: min(44vw, 593px); }
+}
+
+.credential-badge {
+  --rim: clamp(3px, .4vw, 6px);
+  position: absolute;
+  top: 0;
+  right: 0;
+  width: 20%;
+  aspect-ratio: 1;
+  padding: var(--rim);
+  border-radius: 15%;
+  background: linear-gradient(145deg, #fff, #9ab4ae 21%, #30423e 49%, #bfd2ce 73%, #445853);
+  box-shadow: inset 0 0 0 1px #efffffb3, 0 2px #617b75, 0 4px #1b2927, 0 9px 16px #07171070;
+  transform: translate(24%, -13%) rotate(7deg);
+  transition: transform .35s cubic-bezier(.2,.8,.2,1), box-shadow .35s;
+}
+.credential-badge[data-shape="round"] { border-radius: 50%; }
+.credential-badge img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  border-radius: inherit;
+  background: white;
+  box-shadow: 0 0 0 1px #152b30;
+  pointer-events: none;
+}
+.credential-badge[data-shape="round"] img { padding: 6%; }
+.credential-badge::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  border-radius: inherit;
+  background: linear-gradient(115deg, transparent 39%, #ffffff65, transparent 61%) 100% 0 / 300% 100%;
+  pointer-events: none;
+}
+span.credential-badge { pointer-events: none; }
+.credential-badge__arrow {
+  position: absolute;
+  right: 0;
+  bottom: -2%;
+  display: grid;
+  place-items: center;
+  width: clamp(19px, 2vw, 27px);
+  aspect-ratio: 1;
+  color: #a3ffcf;
+  background: #0b2119;
+  border: 1px solid #a4cbbb;
+  border-radius: 50%;
+  font-size: clamp(9px, .85vw, 12px);
+  box-shadow: 0 2px 5px #030e09a8;
+  transform: rotate(-7deg);
+}
+
+.credential-badge[data-shape="square"] .credential-badge__arrow {
+  right: -9%;
+  bottom: -8%;
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  .credential-badge:is(:hover, :focus-visible) {
+    transform: translate(21%, -16%) scale(1.12);
+    box-shadow: 0 3px #57716c, 0 6px #18382f, 0 13px 22px #03141080, 0 0 22px #54f7aa66;
+  }
+  .credential-badge:is(:hover, :focus-visible)::after {
+    background-position: 0 0;
+    transition: background-position .65s ease;
+  }
+}
+@media (max-width: 780px) {
+  .credential-badge { width: 22%; }
+}
